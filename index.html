@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gold Price Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="box">
+
+        <h1>Gold Price Calculator</h1>
+
+        <input id="goldprice" class="input" type="number"
+        placeholder="Current Gold Price of 10gm">
+
+        <input id="goldweight" class="input" type="number"
+        placeholder="Gold Weight in gm">
+
+        <input id="making" class="input" type="number"
+        placeholder="Making Charges (%)">
+
+        <input id="gst" class="input" type="number"
+        placeholder="GST (%)">
+
+        <button id="calbtn" onclick="calculate()">
+            Calculate Amount
+        </button>
+
+        <button id="clrbtn" onclick="clr()">
+            Clear
+        </button>
+
+        <div class="result" id="Gold-amount">
+            Overall Gold Price = ₹0.00
+        </div>
+
+        <div class="result" id="making-amount">
+            Making Cost = ₹0.00
+        </div>
+
+        <div class="result" id="gst-amount">
+            GST Amount = ₹0.00
+        </div>
+
+        <div class="result total" id="total-amount">
+            Payable Amount = ₹0.00
+        </div>
+
+    </div>
+
+<script src="script.js"></script>
+</body>
+</html>
